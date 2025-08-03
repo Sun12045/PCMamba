@@ -1,0 +1,3 @@
+export NCCL_P2P_DISABLE=1 
+python setup.py develop --no_cuda_ext
+CUDA_VISIBLE_DEVICES=0 python basicsr/train.py -opt options/train/GOPRO.yml
